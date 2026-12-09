@@ -1,0 +1,29 @@
+
+一、Jan Willem Nijman - Vlambeer - "The art of screenshake" at INDIGO Classes 2013
+
+演讲者Jan Willem Nijman，是来自荷兰的独立游戏工作室 Vlambeer 的联合创始人，提到作品：《Super Crate Box》《Gun gods》《Luft Rausers》《Nuclear Throne》等等。
+
+游戏的本质是交互和反馈。
+
+30 tiny tricks that will make your action game better.
+(提到SFXR用于快速制作像素风游戏的音效)
+演示粗糙的横板射击游戏，逐步添加细节：降低敌人血量，提高射速，增加敌人数量，更大的子弹，添加枪焰（muzzle flash），提高子弹飞行速度，降低精准度（随机弹道），增加冲击效果（impact effect），命中动画（hit animation），敌人击退（enemy knockback），持久（permanence）（击败敌人残留/场景变化性反馈），相机线性插值（camera lerp(Linear Interpolation)）（平滑运镜，相对面朝方向更大视野等等）,屏幕震动，玩家击退（player knockback）（可能会影响移动机制），睡眠（sleep）（游戏整体停顿几毫秒以表现打击感，或，在特殊时机缓速停顿提高玩家感知），枪械延迟（gun delay）（开火时的微小延迟），后坐力（gun kick）,扫射（strafe）（不改变面朝方向的情况下移动），更多持久性（more permanence）（大量弹壳不自动销毁。。。），低音增强(more bass)，超级机枪（分裂弹道，s弹），随机爆炸（击败敌人时小概率爆炸，可能只有表现），更多敌人，更高的射速&相机震动（ROF & camera kick），更大的爆炸（更大的黑白爆炸特效），更多持久（硝烟），意义（meaning）（you were the monster all along the end）。
+
+采访：1.平衡性设计，敌人数/弹药数/时长。2.（听不清）是否引入触觉反馈。3.屏幕震动是bug吗？
+
+二、Juice it or lose it - a talk by Martin Jonasson & Petri Purho
+
+Juicy things 游戏里指Q弹出水儿可爱的东西；引用 Gamasutra 的文章《How to Prototype a Game in Under 7 Days》有Juice一词；引用 Emily Short博客提到互动小说也有独特Juicy之处。
+
+两种动画（tweening）原理：
+关键帧动画原理，定时A状态至B状态：t = EasingFunction(t); float new_value = start_value + ( t * (end_value - start_value) ）
+补间动画线性插值原理：x += (target - x ) * .1; 
+
+演示打砖块小游戏，代表自己的板，球，若干敌人砖块，添加细节使其更Juicy：
+添加颜色（区分敌人，我，球）；添加 √阻尼方程；√弹簧方程；弹跳方程；添加 旋转和缩放 同时进行补间动画；所有实例添加随机延迟；添加因运动产生的挤压（squeezing）和拉伸（stretching），实际使用鼠标和板子偏移量去计算板子X和Y的缩放从而实现挤压和拉伸；给球添加旋转，然后命中瞬间通过补间动画 放大 变色 再缩小的效果；命中瞬间所有实例进行弹簧放缩；添加 bouncy lines ，球碰到线/墙壁时，线进行弹跳作为反馈；音效根据不同物体做细节区分的反馈音效；合适的BGM；粒子效果，示例中展示命中砖块或墙壁，落点发射些许粒子效果；击碎砖块时补间动画做砖块消失/坠落/击飞/旋转/击碎；球增加拖尾；镜头震动；眼...眼睛和嘴，眼睛看球，嘴做开心和担忧表情；
+
+补充：背景颜色，球分裂等。
+
+三、近期的关于游戏打磨的推特帖子
+俯视角动作砍杀游戏/三维飞机射击/FPS
+可以参考这个胶囊体风格。

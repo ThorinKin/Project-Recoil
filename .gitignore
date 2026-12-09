@@ -1,0 +1,35 @@
+# Unity-generated folders (project root only).
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local IDE and source-control metadata.
+/.vs/
+/.idea/
+/.vscode/
+/.plastic/
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.opendb
+/*.VC.db
+/*.vsconfig
+
+# Operating-system metadata.
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep Assets and their .meta files, Packages, ProjectSettings,
+# and all project notes, source assets, backups and archives versioned.
